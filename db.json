@@ -1,0 +1,27 @@
+{
+  "users": [
+    {
+      "id": "1539",
+      "fname": "aathi",
+      "lname": "g",
+      "email": "aathi@gmail.com",
+      "password": "aathi123",
+      "cpassword": "aathi123"
+    },
+    {
+      "name": "aathi",
+      "dob": "2025-12-01",
+      "department": "HR",
+      "description": "Human Resource",
+      "image": "",
+      "id": "a54b"
+    },
+    {
+      "name": "aathi",
+      "dob": "2025-12-01",
+      "department": "Finance",
+      "description": "financial support",
+      "id": "f989"
+    }
+  ]
+}
